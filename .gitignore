@@ -1,0 +1,25 @@
+# Dataset
+Facial_images/
+
+# Virtual environments
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Trained/generated model artifacts
+*.keras
+*.h5
+training_history.png
+
+# Local environment files
+.env
+.env.*
+
+# IDE/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
